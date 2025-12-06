@@ -1,0 +1,9 @@
+Classification Report:
+              precision    recall  f1-score   support
+
+   Not Fraud       1.00      0.98      0.99     56864
+       Fraud       0.09      0.87      0.16        98
+
+    accuracy                           0.98     56962
+   macro avg       0.54      0.93      0.58     56962
+weighted avg       1.00      0.98      0.99     56962
